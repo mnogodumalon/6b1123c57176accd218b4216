@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "helfer-anmelden",
+      "component": "HelferAnmelden",
+      "title": "Als Helfer anmelden",
+      "endpoints": [
+        {
+          "entity": "schichten",
+          "op": "list",
+          "fields": [
+            "schicht_art",
+            "beginn",
+            "ende",
+            "benoetigte_helfer",
+            "verfuegbare_parkplaetze",
+            "beschreibung"
+          ],
+          "scope": "r.v_beginn >= now()",
+          "scope_description": "zeigt nur Schichten, die noch nicht begonnen haben",
+          "max_records": 200
+        },
+        {
+          "entity": "anmeldungen",
+          "op": "create",
+          "fields": [
+            "schicht",
+            "vorname",
+            "nachname",
+            "handy",
+            "email",
+            "parkplatz_benoetigt",
+            "anmeldeschluessel",
+            "fruehere_anmeldung"
+          ],
+          "key_field": "anmeldeschluessel"
+        }
+      ]
+    }
+  ]
+}
