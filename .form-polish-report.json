@@ -1,0 +1,21 @@
+{
+  "entities": {
+    "Schichten": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "beginn",
+        "benoetigte_helfer"
+      ],
+      "computed_keys": [
+        "_schicht_dauer_stunden"
+      ],
+      "reason": "Beginn und Ende bilden ein Paar, daher wird die Schichtdauer in Stunden als virtueller Wert berechnet; es gibt kein Dauerfeld und keine Preisspalte."
+    },
+    "Anmeldungen": {
+      "placeholders_set": 7,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da es nur Anmeldedaten ohne Datumspaar oder Preis-Mengen-Kette gibt."
+    }
+  }
+}

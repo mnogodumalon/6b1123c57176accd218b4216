@@ -1,0 +1,30 @@
+{
+  "pages": {
+    "en": {
+      "Alle Schichten sind vorbei — danke an alle Helferinnen und Helfer!": "All shifts are over — thanks to all helpers!",
+      "Als Nächstes: {0} am {1} — es fehlen noch {2} Helfer.": "Next up: {0} on {1} — {2} helpers still needed.",
+      "Anmeldungen nach Status": "Registrations by status",
+      "Anstehend: {0} — alle nächsten Schichten sind gut besetzt.": "Upcoming: {0} — all upcoming shifts are well staffed.",
+      "Anstehende Schichten": "Upcoming shifts",
+      "Bearbeiten": "Edit",
+      "Besetzt": "Staffed",
+      "Erste Schicht anlegen": "Create first shift",
+      "Helfer anmelden": "Register helper",
+      "Keine anstehenden Schichten.": "No upcoming shifts.",
+      "Lege die erste Schicht für das Sommerfest an.": "Create the first shift for the summer festival.",
+      "Neue Schicht": "New shift",
+      "Niemand auf der Warteliste — alle Anmeldungen sind fest dabei.": "Nobody on the waitlist — all registrations are confirmed.",
+      "Noch keine Schichten — lege Aufbau, Grill, Getränke, Kasse und Abbau an, dann können sich Helfer eintragen.": "No shifts yet — create setup, grill, drinks, cashier and teardown, then helpers can sign up.",
+      "Offene Plätze": "Open spots",
+      "Parkplätze belegt": "Parking spots taken",
+      "Parkplätze {0}/{1}": "Parking spots {0}/{1}",
+      "Prüfen": "Review",
+      "Schicht öffnen": "Open shift",
+      "Warteliste": "Waitlist",
+      "am {0} ist noch nicht voll besetzt — {1} Helfer fehlen.": "on {0} is not fully staffed yet — {1} helpers missing.",
+      "{0}/{1} Helfer": "{0}/{1} helpers",
+      "{0}/{1} Helfer · {2} auf Warteliste": "{0}/{1} helpers · {2} on waitlist"
+    }
+  },
+  "v": 1
+}

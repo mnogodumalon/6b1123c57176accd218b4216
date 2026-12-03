@@ -1,0 +1,15 @@
+/* Colours of THIS dashboard that its owner asked for by name.
+ *
+ * The only colour file an agent may write. src/index.css imports it and an
+ * update never replaces it. Tokens and Tailwind's palette already work in both
+ * schemes — add a colour here only when the owner wants an exact tone the
+ * palette does not have. One name, three lines, BOTH values:
+ *
+ *   @theme inline { --color-brand-teal: var(--c-brand-teal); }
+ *   :root { --c-brand-teal: #0e7490; }
+ *   .dark { --c-brand-teal: #67e8f9; }
+ *
+ * That gives the classes bg-brand-teal, text-brand-teal, border-brand-teal.
+ * The dark value is the same hue, light enough to read on a dark surface
+ * (#1b1a19); scripts/check-scheme.mjs checks that both values exist.
+ * Never redefine a token of index.css here (--primary, --background, …). */
